@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>みんなでメトロノーム — 使い方</title>
+<title>みんなでメトロノーム — Android版の使い方</title>
 <meta name="description" content="離れていても、同じテンポを手首で感じる。連弾・アンサンブルのための触覚メトロノームの使い方。">
 <style>
 :root{
@@ -182,19 +182,19 @@ footer{
 <body>
 
 <header>
-  <h1>みんなでメトロノーム<span class="beta">（テストプレイ）</span></h1>
+  <h1>みんなでメトロノーム</h1>
   <p>離れていても、同じテンポを一緒に感じる。</p>
 </header>
 
 <div class="wrap">
 
 <div class="quick">
-  <h2>まず試してほしいこと</h2>
+  <h2>使い方の流れ</h2>
   <ol>
     <li>1人が<strong>「部屋を作る」</strong></li>
     <li>ほかの人が<strong>4桁のルームキーで参加</strong></li>
     <li>部屋を作った人が<strong>「せえの！」</strong></li>
-    <li><strong>「みんなに終了」</strong>で止めて、BPMを変えてもう一度<strong>「せえの！」</strong></li>
+    <li><strong>「みんなに終了」</strong>で止める</li>
     <li><strong>「退出」</strong>（部屋を作った人は<strong>「解散」</strong>）</li>
   </ol>
   <p class="jump">
@@ -220,77 +220,56 @@ footer{
   <li>iPhone と Android、どちらでも参加できます</li>
 </ul>
 
-<h2>準備する</h2>
+<h2>入れる</h2>
 <p>お持ちの機種によって、入れるものが変わります。</p>
 
-<div class="note">
-  <strong>お使いのものが最新版か、確かめてください。</strong><br>
-  古いままだと、直したはずの不具合がそのまま残っています。
-  <table>
-    <tr><th>使うもの</th><th>最新版</th><th>入れ直し方</th></tr>
-    <tr><td>Android スマホ</td><td><strong>84</strong></td><td><a href="https://play.google.com/apps/testing/com.hanaasa.minnademetronome">このリンク</a>から開いて「更新」（<strong>検索では出てきません</strong>）</td></tr>
-    <tr><td>Android のスマートウォッチ</td><td><strong>85</strong></td><td><strong>パソコン・iPhone・iPad のブラウザ</strong>から（<a href="#watch-pc">手順を見る</a>）。Android スマホからは出てきません（バグっぽいです）</td></tr>
-  </table>
-  <p class="small">
-    <strong>いま入っている版の見かた：</strong>
-    スマホは、画面の右上の <span class="key">?</span> を押すと出る窓の「アプリ」の欄に <code>1.0 (84)</code> のように出ています。
-    自動で更新されるまで時間がかかることがあります。見つけたら<strong>ビシッと「更新」を押してください。</strong>
-  </p>
-</div>
+<div class="device-grid">
 
-<div class="note">
-  <strong>Android の方へ：先にメールアドレスをご連絡ください</strong><br>
-  Google Play のテスト版は、<strong>登録された Google アカウントからしかインストールできません</strong>。
-  下のリンクを開いても「このテストに参加できません」と出る場合は、まだ登録されていません。
-  <strong>ふだん Play ストアで使っている Google アカウントのメールアドレス</strong>をご連絡ください。
-  登録すると入れられるようになります（反映まで数分〜数十分かかることがあります）。
-</div>
+  <div class="device" id="install-phone">
+    <span class="tag">Android</span>
+    <h3>スマホに入れる</h3>
+    <p>Android スマホにアプリを入れれば、それだけで参加できます。</p>
+    <p><a class="btn" href="https://play.google.com/store/apps/details?id=com.hanaasa.minnademetronome">Google Play で入れる</a></p>
+  </div>
 
-<div class="note">
-  <strong>いまの配信状況</strong>
-  <ul>
-    <li><strong>スマホ版：インストール可能です。</strong></li>
-    <li><strong>ウォッチ版：インストール可能です。</strong>ただし
-      <strong>Android のスマホからだと、デバイスの一覧にウォッチが出てこないこと</strong>があります（バグっぽいです）。
-      その場合は<a href="#watch-pc">パソコンや iPhone から入れる方法</a>をご覧ください（数分で入ります）。</li>
-  </ul>
-  <p class="small" style="margin:10px 0 0">
-    <strong>アプリ名に「内部用」と出ている方だけ、下の手順をお願いします。</strong>
-    リンクを開いたときに「みんなでメトロノーム（<strong>内部用</strong>早期アクセス）」と表示された場合です。<br>
-    「みんなでメトロノーム（早期アクセス）」と出ている方は、<strong>そのままインストールできます</strong>（この欄は読み飛ばしてください）。
-  </p>
-  <ol class="small" style="margin:8px 0 0;padding-left:22px;line-height:1.9">
-    <li>下の「Google Play で入れる」を開いて、<strong>「テスターになる」を押す</strong><br>
-      <span style="color:var(--muted)">いま入っているアプリは、まだ消さないでください</span></li>
-    <li><strong>そのまま待つ</strong>（1時間ほどかかることがあります）</li>
-    <li>Play ストアでアプリの名前を見る<br>
-      <span style="color:var(--muted)">「みんなでメトロノーム（<strong>内部用</strong>早期アクセス）」→ まだです。もう少し待ってください<br>
-      「みんなでメトロノーム（早期アクセス）」→ 切り替わりました</span></li>
-    <li>切り替わったら「<strong>更新</strong>」を押す<br>
-      <span style="color:var(--muted)">「インストールできません」と出たら、<strong>一度アンインストール</strong>してから、そのまま<strong>インストール</strong>してください</span></li>
-  </ol>
+  <div class="device" id="install-watch">
+    <span class="tag" id="wear">Pixel Watch などの Wear OS</span>
+    <h3>Watch（Wear OS）に入れる</h3>
+    <p>
+      Wear OS の時計は、<strong>時計だけでも参加できます</strong>。
+      スマホを持っていなくても大丈夫です。
+    </p>
+    <p>
+      <strong>文字盤に登録できます（コンプリケーション）。</strong>
+      いま設定している BPM が文字盤に出て、タップするとすぐアプリが開きます。
+    </p>
+    <p><a class="btn" href="https://play.google.com/store/apps/details?id=com.hanaasa.minnademetronome">Google Play で入れる</a></p>
+    <p class="small">
+      <strong>スマホ版と同じページから入れられます。</strong>
+    </p>
+    <p class="note small" style="margin:10px 0 0">
+      Android のスマホからだと、インストール先を選ぶ一覧に<strong>ウォッチが出てこない</strong>ことがあります。
+      その時は、パソコン（または iPhone / iPad）のブラウザから入れてください。<br>
+      <a href="#watch-pc"><strong>→ パソコンから入れる手順を見る</strong></a>
+    </p>
+    <p class="small">
+      ※時計とスマホは<strong>同じ Google アカウント</strong>にしてください。
+    </p>
+  </div>
+
+
+
 </div>
 
 <div class="note" id="watch-pc">
-  <strong>Wear OS の時計に入れるときは、パソコン・iPhone・iPad のブラウザから</strong><br>
+  <strong>Wear OS の時計に入れるときは、パソコン・iPhone・iPad のブラウザからが確実です</strong><br>
   Android のスマホからだと、インストール先を選ぶ一覧に<strong>ウォッチが出てこない</strong>ことがあります。
   <strong>パソコンか iPhone / iPad のブラウザからなら、確実に入れられます。</strong>
-  <strong>Android スマホしかお持ちでない方も、パソコンがあれば大丈夫です。</strong>
   <ol style="margin:10px 0 0;padding-left:22px;line-height:1.9">
     <li><strong>パソコン / iPhone / iPad</strong> のブラウザで、下のページを開く<br>
-      <a href="https://play.google.com/apps/testing/com.hanaasa.minnademetronome">Google Play のページを開く</a><br>
-      <span class="small" style="color:var(--muted)">テスター登録ができていれば、オプトインのページは「You are a tester.（あなたはテスターです）」と表示されます</span>
-      <figure class="shot">
-        <img src="img/watch-pc-1-tester.png" alt="You are a tester. と表示されたオプトインページ">
-        <figcaption>この表示が出ていればOKです</figcaption>
-      </figure>
-    </li>
+      <a href="https://play.google.com/store/apps/details?id=com.hanaasa.minnademetronome">Google Play のページを開く</a></li>
     <li><strong>時計と同じ Google アカウントでログインしているか</strong>を確認する<br>
-      <span class="small" style="color:var(--muted)">画面の右上のアイコンで確認できます</span><br>
-      <span class="small">そのページにある
-      「If you don't have the みんなでメトロノーム app installed,
-      <strong>download it on Google Play</strong>」の
-      <strong>download it on Google Play</strong> をタップ！</span></li>
+      <span class="small" style="color:var(--muted)">画面の右上のアイコンで確認できます</span></li>
     <li>「<strong>Install on more devices</strong>（他のデバイスにインストール）」を押す
       <figure class="shot">
         <img src="img/watch-pc-2-install.png" alt="Google Play のページに出る「Install on more devices」ボタン">
@@ -311,63 +290,6 @@ footer{
     すでに入っている端末には「Your device already has this item installed」と出ます。
     これは「入っています」という意味なので、そのままで大丈夫です。
   </p>
-</div>
-
-<div class="device-grid">
-
-  <div class="device" id="install-phone">
-    <span class="tag">Android</span>
-    <h3>スマホに入れる</h3>
-    <p>Android スマホにアプリを入れれば、それだけで参加できます。</p>
-    <p><a class="btn" href="https://play.google.com/apps/testing/com.hanaasa.minnademetronome">Google Play で入れる</a></p>
-    <ol class="small" style="margin:8px 0 0;padding-left:22px;line-height:1.9">
-      <li>上のボタンを開いて、「<strong>テスターになる</strong>」を押す<br>
-        <span style="color:var(--muted)">「あなたはテスターです」と出れば登録完了</span></li>
-      <li>そのページの「<strong>Google Play でダウンロード</strong>」を開く</li>
-      <li>「<strong>インストール</strong>」を押す</li>
-      <li>アプリを開いて、右上の <span class="key">?</span> を押した窓に <code>1.0 (84)</code> と出ていれば最新</li>
-    </ol>
-    <p class="small">
-      <strong>先にメールアドレスの登録が必要です</strong>（上の案内を見てください）。<br>
-      登録が反映されるまで<strong>1時間ほどかかることがあります</strong>。
-      すぐ入れられなくても、少し時間をおいてください。<br>
-      <strong>スマホと時計で同じ Google アカウント</strong>にしてください。別のアカウントだと、いつまでも入れられません。
-    </p>
-  </div>
-
-  <div class="device" id="install-watch">
-    <span class="tag" id="wear">Pixel Watch などの Wear OS</span>
-    <h3>Watch（Wear OS）に入れる</h3>
-    <p>
-      Wear OS の時計は、<strong>時計だけでも参加できます</strong>。
-      スマホを持っていなくても大丈夫です。
-    </p>
-    <p>
-      <strong>文字盤に登録できます（コンプリケーション）。</strong>
-      いま設定している BPM が文字盤に出て、タップするとすぐアプリが開きます。
-    </p>
-    <p><a class="btn" href="https://play.google.com/apps/testing/com.hanaasa.minnademetronome">Google Play で入れる</a></p>
-    <p class="small">
-      <strong>スマホ版と同じ、このリンク1つでOKです。</strong>時計用の別のリンクはありません。
-    </p>
-    <p class="note small" style="margin:10px 0 0">
-      <strong>時計に入れるときは、パソコン（または iPhone / iPad）のブラウザから入れてください。</strong>
-      Android のスマホからだと、インストール先を選ぶ一覧に<strong>ウォッチが出てきません</strong>（バグっぽいです）。
-      故障ではなく、Google Play 側の仕様です。<br>
-      <a href="#watch-pc"><strong>→ パソコンから入れる手順を見る</strong></a>
-    </p>
-    <ol class="small" style="margin:10px 0 0;padding-left:22px;line-height:1.9">
-      <li>上のボタンから「<strong>テスターになる</strong>」を押す（まだの方だけ）</li>
-      <li><a href="#watch-pc">パソコンのブラウザから時計にインストール</a></li>
-    </ol>
-    <p class="small">
-      ※時計とスマホは<strong>同じ Google アカウント</strong>にしてください。<br>
-      ※テスト中のアプリは<strong>時計の Play ストアで検索しても出てきません</strong>。
-    </p>
-  </div>
-
-
-
 </div>
 
 <div class="note">
@@ -472,10 +394,6 @@ footer{
   <td>スマホは、BPM の数字の下にあるスピーカーのボタンを押してください（最初はオフ）。時計は振動だけです。</td>
 </tr>
 <tr>
-  <td>Play のリンクを開くと「テストに参加できません」と出る</td>
-  <td>そのメールアドレスがまだ登録されていません。Play ストアで使っている Google アカウントのメールアドレスをご連絡ください。登録後、反映まで数分〜数十分かかることがあります。</td>
-</tr>
-<tr>
   <td>つながらない</td>
   <td>4桁の数字が合っているか確認してください。両方ともインターネットにつながっている必要があります（Wi-Fi かモバイル通信）。</td>
 </tr>
@@ -485,7 +403,7 @@ footer{
 </tr>
 <tr>
   <td>時計で、手首を下ろすと止まる</td>
-  <td><strong>最新版が入っているか確認してください。</strong>古い版には、手首を下ろしても鳴り続ける仕組みが入っていません。<br>それでも止まる時は、時計でアプリを開いた状態にしてからもう一度お試しください。</td>
+  <td>時計でアプリを開いた状態にしてから、もう一度お試しください。</td>
 </tr>
 <tr>
   <td>人数が増えない</td>
@@ -509,49 +427,10 @@ footer{
 </tr>
 </table>
 
-<h2>いま試してもらっていること</h2>
-<p>このアプリはまだテスト中です。使ってみて、こんなことを教えてもらえると助かります。</p>
-<ul>
-  <li>合図がちゃんと揃って感じられたか</li>
-  <li>振動の強さ・長さはちょうどいいか</li>
-  <li>「せえの！」の合図の長さは、待たされすぎないか／短すぎないか</li>
-  <li>操作に迷ったところ</li>
-  <li>うまく動かなかった場面（その時の機種と状況）</li>
-</ul>
-
-<div class="note">
-  <strong>うまく動かなかったときは</strong><br>
-  選ぶだけで報告できるフォームを用意しました。文字入力は必要ありません。
-  スクショや画面録画も添付できます。<br>
-  <p style="margin:10px 0 0"><a class="btn" href="https://tally.so/r/44VEeY">報告する</a></p>
-  <p class="small" style="margin:8px 0 0">
-    スマホのアプリの右上にある <span class="key">?</span> から送ると、端末やアプリの情報が自動で入ります。
-    そちらからのほうが、原因を早く見つけられます。
-  </p>
-</div>
-
-<p><strong>スマートウォッチをお持ちの方は、特にこの2つを見てください。</strong></p>
-<ul>
-  <li><strong>手首を下ろしたまま演奏していて、鳴り続けたか</strong>（途中で止まったら、その時の状況も）</li>
-  <li><strong>文字盤に戻った時に、止まってしまわないか</strong>（起きた回数や頻度を教えてください）</li>
-</ul>
-
-<div class="note">
-  <strong>お願い：テスターの登録は 14 日間そのままにしてください 🙏</strong><br>
-  正式に公開するために、Google から<strong>「14 日間つづけてテスターがいること」</strong>という条件が出ています。
-  <ul>
-    <li><strong>「テスターの登録をやめる（Leave the program）」は押さないでください</strong></li>
-    <li>アプリを消してしまっても、<strong>登録さえ残っていれば大丈夫</strong>です</li>
-    <li>期間中に一度でも触っていただけると、とても助かります</li>
-  </ul>
-</div>
-
-
 </div>
 
 <footer>
   みんなでメトロノーム<br>
-  <small>テスト版のため、予告なく仕様が変わることがあります</small><br>
   <small><a href="privacy.html">プライバシーポリシー</a>　/　<a href="mailto:minnademetronome.support@gmail.com">お問い合わせ</a></small><br>
   <small>&copy; HANAASA</small>
 </footer>
