@@ -158,7 +158,7 @@ footer{
 <div class="wrap">
 
 <h1>プライバシーポリシー</h1>
-<p class="small">みんなでメトロノーム（iPhone / Apple Watch / Android / Wear OS 版）<br>最終更新日：2026年10月24日</p>
+<p class="small">みんなでメトロノーム（iPhone / Apple Watch / Android / Wear OS 版）<br>最終更新日：2026年12月1日</p>
 
 <h2>1. はじめに</h2>
 <p>
@@ -183,9 +183,9 @@ footer{
 <p>本アプリに広告は含まれていません。アプリ内課金もありません。</p>
 
 <h2>3. ほかの人と繋がるときに送られる情報</h2>
-<p>本アプリは、インターネット経由の「みんなで」で、ほかの人と同じテンポで動かします。送られる情報は<strong>演奏に必要なものだけ</strong>です。</p>
+<p>本アプリは、インターネット経由のルームで、ほかの人と同じテンポで動かします。送られる情報は<strong>演奏に必要なものだけ</strong>です。</p>
 
-<h3>「みんなで」（インターネット経由）</h3>
+<h3>ルーム（インターネット経由）</h3>
 <p>ルームキー（4桁の数字）を合図に、外部サービス <strong>Ably</strong> を経由して次の情報をやり取りします。</p>
 <ul>
   <li>ルームキー（4桁の数字。ご自身の端末が作るか、入力したもの）</li>
@@ -210,7 +210,7 @@ footer{
   <li>端末の機種名、OS のバージョン</li>
   <li>本アプリのバージョン</li>
   <li>端末の言語設定</li>
-  <li>そのときの接続方法（みんなで／未接続）、ルームキー、参加人数</li>
+  <li>そのときの接続状態（ルームに入っているか）、ルームキー、参加人数</li>
   <li>スマートウォッチが接続されているかどうか</li>
   <li>そのとき演奏中だったかどうか</li>
   <li>報告した日時</li>
@@ -223,9 +223,10 @@ footer{
 <h2>5. 端末の権限について</h2>
 <table>
   <tr><th>権限</th><th>使う理由</th><th>対象</th></tr>
-  <tr><td>インターネット</td><td>「みんなで」でルームを共有するため</td><td>すべて</td></tr>
+  <tr><td>インターネット</td><td>ルームでほかの人とつながるため</td><td>すべて</td></tr>
+  <tr><td>ネットワークの状態の確認</td><td>インターネットにつながっているかを確かめるため</td><td>Android / Wear OS</td></tr>
   <tr><td>バイブレーション</td><td>テンポを振動で伝えるため</td><td>すべて</td></tr>
-  <tr><td>画面を消灯させない</td><td>演奏中にテンポが止まらないようにするため</td><td>Android / Wear OS</td></tr>
+  <tr><td>スリープの防止</td><td>演奏中に画面が消えても、テンポが止まらないようにするため（画面を点けたままにするものではありません）</td><td>Android / Wear OS</td></tr>
   <tr><td>通知</td><td>ルームに接続している間、「ルームに接続中」とお知らせするため。<strong>下の説明をご覧ください</strong></td><td>Android / Wear OS</td></tr>
   <tr><td>音声の再生</td><td>画面を消してもテンポが止まらないようにするため。<strong>マイクは使いません。</strong></td><td>iPhone</td></tr>
 </table>
@@ -251,7 +252,7 @@ footer{
 <h2>6. 外部サービスについて</h2>
 <p>本アプリは、次の外部サービスを利用しています。</p>
 <ul>
-  <li><strong>Ably</strong>（Ably Real-time Ltd.）— 「みんなで」のルーム通信の中継に使用します。通信の性質上、接続元の IP アドレスなどが同社側で記録される場合があります。</li>
+  <li><strong>Ably</strong>（Ably Real-time Ltd.）— ルーム通信の中継に使用します。通信の性質上、接続元の IP アドレスなどが同社側で記録される場合があります。</li>
   <li><strong>Tally</strong> / <strong>Google スプレッドシート</strong> — バグ報告を受け取り、記録するために使用します。</li>
   <li><strong>Google Play</strong>（Android / Wear OS 版）— アプリの配信に使用します。インストール数などの統計が Google から提供されますが、個人を特定できる情報は含まれません。</li>
   <li><strong>App Store</strong> / <strong>TestFlight</strong>（iPhone / Apple Watch 版）— アプリの配信に使用します。インストール数などの統計が Apple から提供されますが、個人を特定できる情報は含まれません。</li>
