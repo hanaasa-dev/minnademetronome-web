@@ -167,7 +167,7 @@ footer{
 </p>
 <div class="note">
   <strong>The App needs no account and no sign-in.</strong>
-  It does not collect your name, email address, phone number, location, contacts, or advertising ID.
+  The App does not collect your name, email address, phone number, location, contacts, or advertising ID.
 </div>
 
 <h2>2. Information we do not collect</h2>
@@ -175,7 +175,7 @@ footer{
 <ul>
   <li>Personal information such as your name, email address, or phone number</li>
   <li>Location</li>
-  <li>Contacts, calendars, photos, or files</li>
+  <li>Contacts, calendars, photos, or files (except what you choose to attach to a bug report form; see section 4)</li>
   <li>Advertising ID or any other identifier used for advertising</li>
   <li>Audio (the App does not use the microphone)</li>
   <li>Usage analytics or activity history</li>
@@ -195,16 +195,17 @@ footer{
   <li><strong>A temporary identifier</strong> (a random string created again each time the App starts; it is not linked to you)</li>
 </ul>
 <p class="small">
-  A Room Key is shared only when you tell it to someone. Only people who enter the same Room Key can join the same room.
+  A Room Key is shared only when you tell it to someone. Anyone who enters the same Room Key can join the same room.
   A Room Key cannot be used to identify you.
 </p>
 
 <h2>4. Bug reports</h2>
 <p>
-  Information needed to investigate problems is sent only when you tap "?" (Contact) at the top right of the screen.
-  <strong>Nothing is sent unless you tap it.</strong> When you tap it, the App shows what will be sent, and you can choose whether to send it.
+  When you tap "?" (Contact) at the top right of the screen, the App shows what will be sent.
+  Tapping "Open Form" opens the contact form (Tally) in your browser.
+  <strong>Information is sent only when you tap "Send" on the form.</strong> Nothing is sent before that.
 </p>
-<p>The following information is sent:</p>
+<p>The App fills in the following automatically:</p>
 <ul>
   <li>Your platform (android / ios)</li>
   <li>Device model and OS version</li>
@@ -212,12 +213,14 @@ footer{
   <li>Device language setting</li>
   <li>Connection state at that moment (room / not connected), Room Key, and number of people</li>
   <li>Whether a smartwatch is connected</li>
-  <li>Whether the metronome was playing at that moment</li>
+  <li>Whether the metronome was playing at that moment (iPhone only)</li>
   <li>Date and time of the report</li>
 </ul>
+<p>The form also sends the answers you choose (what happened and how often) and, if you add them, <strong>a note and screenshots or screen recordings</strong>.</p>
 <p class="small">
-  It does not include your name, email address, or location. The report is recorded in a <strong>Google Sheets</strong> spreadsheet
-  through a form on the external service <strong>Tally</strong>, and is used only to investigate problems.
+  The form has no field for your name or email address. Anything you write in a note or include in an attachment is sent as is.
+  Reports are stored by the external service <strong>Tally</strong> and also recorded in a <strong>Google Sheets</strong> spreadsheet.
+  They are used only to investigate problems and can be seen only by the developer.
 </p>
 
 <h2>5. Device permissions</h2>
@@ -252,18 +255,20 @@ footer{
 <h2>6. External services</h2>
 <p>The App uses the following external services:</p>
 <ul>
-  <li><strong>Ably</strong> (Ably Real-time Ltd.) — relays room communication. Due to the nature of the connection, information such as your IP address may be logged by Ably.</li>
-  <li><strong>Tally</strong> / <strong>Google Sheets</strong> — receive and record bug reports.</li>
+  <li><strong>Ably</strong> (Ably Real-time Ltd.) — relays room communication. Under Ably's policy, connection records (including IP addresses) are deleted within 30 days (<a href="https://ably.com/privacy">Ably privacy policy</a>).</li>
+  <li><strong>Tally</strong> — receives and stores bug report forms. Data is stored on servers in the EU.</li>
+  <li><strong>Google Sheets</strong> — records bug reports.</li>
   <li><strong>Google Play</strong> (Android / Wear OS) — distributes the App. Google provides statistics such as install counts, which do not include personally identifiable information.</li>
   <li><strong>App Store</strong> / <strong>TestFlight</strong> (iPhone / Apple Watch) — distribute the App. Apple provides statistics such as install counts, which do not include personally identifiable information.</li>
 </ul>
-<p>The App never sells or shares your information with third parties.</p>
+<p>We do not sell your information or share it with third parties for advertising. The services above are used only to relay communication and to receive and store contact forms.</p>
+<p>Communication between the App and Ably, and between the contact form and Tally, is <strong>encrypted (TLS)</strong>.</p>
 
 <h2>7. Data storage</h2>
 <ul>
   <li>Settings such as tempo and beats per bar are <strong>stored on your device</strong>. If device backup is turned on (such as Google backup on Android or iCloud backup on iPhone), they may be included in the backup.</li>
   <li>Information exchanged in a room is used only at that moment to keep everyone in time.</li>
-  <li>Bug reports are kept in the spreadsheet for <strong>90 days</strong> after they are sent, and then deleted. To have a report deleted sooner, see <a href="#delete">"8. Request data deletion" below</a>.</li>
+  <li>Bug reports are <strong>kept until the investigation is finished</strong>, and deleted on request. To have a report deleted, see <a href="#delete">"8. Request data deletion" below</a>.</li>
 </ul>
 
 <h2 id="delete">8. Request data deletion</h2>
@@ -272,14 +277,11 @@ footer{
 </div>
 
 <h3>Data that can be deleted</h3>
-<p>The content sent from "?" (Contact) at the top right of the App screen. Specifically, the following 11 items:</p>
+<p>The content sent through the form from "?" (Contact) at the top right of the App screen:</p>
 <ul>
-  <li>Platform (android / ios), device model, OS version</li>
-  <li>App version, device language setting</li>
-  <li>Connection state at that moment, Room Key, number of people</li>
-  <li>Smartwatch connection state</li>
-  <li>Whether the metronome was playing at that moment</li>
-  <li>Date and time sent</li>
+  <li>The information the App fills in automatically (listed in section 4)</li>
+  <li>The answers you chose on the form</li>
+  <li>Your note and any attached screenshots or screen recordings</li>
 </ul>
 <p class="small">
   The App stores no other user data. Settings such as tempo and beats per bar are stored on your device, so
@@ -289,7 +291,8 @@ footer{
 
 <h3>Retention period</h3>
 <p>
-  Bug reports are kept for <strong>90 days</strong> after they are sent, <strong>and then deleted</strong>.
+  Bug reports are <strong>kept until the investigation is finished</strong>, and deleted on request.
+  When we delete a report, we delete it from both Tally and the Google Sheets spreadsheet.
 </p>
 
 <h3>How to request deletion</h3>
@@ -309,7 +312,7 @@ footer{
 <h2>9. Children's privacy</h2>
 <p>
   The App is not directed at children under 13, and we do not knowingly collect personal information from children under 13.
-  The App does not collect personal information from anyone, regardless of age.
+  The App does not collect personal information from anyone, regardless of age (except what you choose to write or attach in a bug report).
 </p>
 
 <h2>10. Changes to this policy</h2>
