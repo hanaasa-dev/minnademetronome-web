@@ -201,9 +201,10 @@ footer{
 
 <h2>4. Bug reports</h2>
 <p>
-  When you tap "?" (Contact) at the top right of the screen, the App shows what will be sent.
+  When you tap "?" (Contact) at the top right of the screen, the App shows what will be sent. <strong>Nothing is sent at this point.</strong>
   Tapping "Open Form" opens the contact form (Tally) in your browser.
-  <strong>Information is sent only when you tap "Send" on the form.</strong> Nothing is sent before that.
+  At that moment, the information the App fills in automatically (listed below) <strong>is passed to Tally as part of the form's web address (URL)</strong> so that it can appear in the form.
+  Your answers, note, and attachments are sent when you tap "Send" on the form.
 </p>
 <p>The App fills in the following automatically:</p>
 <ul>
@@ -219,6 +220,7 @@ footer{
 <p>The form also sends the answers you choose (what happened and how often) and, if you add them, <strong>a note and screenshots or screen recordings</strong>.</p>
 <p class="small">
   The form has no field for your name or email address. Anything you write in a note or include in an attachment is sent as is.
+  <strong>Please do not include your name, contact details, or anything else that could identify you in a note, image, or video.</strong>
   Reports are stored by the external service <strong>Tally</strong> and also recorded in a <strong>Google Sheets</strong> spreadsheet.
   They are used only to investigate problems and can be seen only by the developer.
 </p>
@@ -255,7 +257,7 @@ footer{
 <h2>6. External services</h2>
 <p>The App uses the following external services:</p>
 <ul>
-  <li><strong>Ably</strong> (Ably Real-time Ltd.) — relays room communication. Under Ably's policy, connection records (including IP addresses) are deleted within 30 days (<a href="https://ably.com/privacy">Ably privacy policy</a>).</li>
+  <li><strong>Ably</strong> (Ably Real-time Ltd.) — relays room communication. Ably receives connection records (including the temporary identifier and IP address) to calculate usage fees. Ably's privacy policy states that connection records including IP addresses are deleted within 30 days, and identifiers and usage records within 13 months (<a href="https://ably.com/privacy">Ably privacy policy</a>).</li>
   <li><strong>Tally</strong> — receives and stores bug report forms. Data is stored on servers in the EU.</li>
   <li><strong>Google Sheets</strong> — records bug reports.</li>
   <li><strong>Google Play</strong> (Android / Wear OS) — distributes the App. Google provides statistics such as install counts, which do not include personally identifiable information.</li>
@@ -268,7 +270,7 @@ footer{
 <ul>
   <li>Settings such as tempo and beats per bar are <strong>stored on your device</strong>. If device backup is turned on (such as Google backup on Android or iCloud backup on iPhone), they may be included in the backup.</li>
   <li>Information exchanged in a room is used only at that moment to keep everyone in time. On the Ably servers that relay it, it is kept for <strong>only two minutes</strong>, which is Ably's default (we have not turned on longer storage).</li>
-  <li>Bug reports are <strong>kept until the investigation is finished</strong>, and deleted on request. To have a report deleted, see <a href="#delete">"8. Request data deletion" below</a>.</li>
+  <li>Bug reports are <strong>kept only as long as needed to investigate the problem</strong>, and deleted once they are no longer needed. We will also delete them earlier on request. To have a report deleted, see <a href="#delete">"8. Request data deletion" below</a>.</li>
 </ul>
 
 <h2 id="delete">8. Request data deletion</h2>
@@ -291,7 +293,7 @@ footer{
 
 <h3>Retention period</h3>
 <p>
-  Bug reports are <strong>kept until the investigation is finished</strong>, and deleted on request.
+  Bug reports are <strong>kept only as long as needed to investigate the problem</strong>, and deleted once they are no longer needed. We will also delete them earlier on request.
   When we delete a report, we delete it from both Tally and the Google Sheets spreadsheet.
 </p>
 
